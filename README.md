@@ -1,4 +1,4 @@
-# Employee Management System 🚀
+# Employee Management System 
 
 A simple **Spring Boot** project to manage employees.  
 This project demonstrates how to build a RESTful API with **CRUD operations** using:
@@ -10,7 +10,7 @@ This project demonstrates how to build a RESTful API with **CRUD operations** us
 
 ---
 
-## 🔹 Features
+🔹 Features
 - Add a new employee
 - View all employees
 - View employee by ID
@@ -19,7 +19,7 @@ This project demonstrates how to build a RESTful API with **CRUD operations** us
 
 ---
 
-## 🔹 API Endpoints
+🔹 API Endpoints
 
 | Method | Endpoint          | Description              |
 |--------|------------------|--------------------------|
@@ -31,7 +31,7 @@ This project demonstrates how to build a RESTful API with **CRUD operations** us
 
 ---
 
-## 🔹 Example JSON for POST/PUT
+ Example JSON for POST/PUT
 ```json
 {
   "name": "Pradhum Kadel",
